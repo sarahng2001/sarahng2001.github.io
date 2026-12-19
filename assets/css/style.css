@@ -281,3 +281,49 @@ figcaption { position: absolute; left: 14px; bottom: 14px; padding: 6px 12px; bo
 }
 
 .float.code { font: 700 1.05rem ui-monospace, Menlo, Consolas, monospace; color: #c9c1ff; }
+
+/* ---------- Night landscape (misty mountains, forest, stars) ---------- */
+:root { --serif: "Cormorant Garamond", Georgia, serif; }
+.hero, .page-hero { background: #0a1424; }
+.landscape { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+.hero > .wrap, .page-hero > .wrap { position: relative; z-index: 2; }
+.hero .ecg, .page-hero .ecg { z-index: 1; opacity: .45; }
+.stars circle { animation: twinkle 6s ease-in-out infinite; }
+@keyframes twinkle { 0%,100% { opacity: .9; } 50% { opacity: .25; } }
+.mist { animation: drift 28s ease-in-out infinite alternate; }
+.mist.m2 { animation-duration: 36s; animation-direction: alternate-reverse; }
+@keyframes drift { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+/* Keep text easy to read over the picture */
+.hero::after, .page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, rgba(8,16,30,.72) 0%, rgba(8,16,30,.35) 55%, rgba(8,16,30,0) 100%); }
+.page-hero { padding: 80px 0 96px; }
+.hero { padding: 84px 0 130px; }
+
+/* Elegant serif headings */
+.hero h1, .page-hero h1, .section-head h2, .intro-text h2, .post-head h1 { font-family: var(--serif); font-weight: 700; letter-spacing: 0; }
+.hero h1 { font-size: clamp(3rem, 7vw, 4.8rem); line-height: 1; }
+.page-hero h1 { font-size: clamp(2.6rem, 6vw, 3.8rem); }
+.section-head h2, .intro-text h2 { font-size: clamp(1.9rem, 3.6vw, 2.5rem); }
+.post-head h1 { font-size: clamp(2.4rem, 5.5vw, 3.4rem); }
+.hero-art .avatar-lg { box-shadow: 0 0 0 8px rgba(255,255,255,.08), 0 0 60px rgba(185,176,245,.35), 0 20px 50px rgba(0,0,0,.45); }
+
+/* Forest line on top of the footer */
+.site-footer { background: #0c162b; }
+@media (max-width: 860px) {
+  .hero::after, .page-hero::after { background: linear-gradient(180deg, rgba(8,16,30,.25), rgba(8,16,30,.6)); }
+}
+
+/* ---------- Leaves drifting around the photo ---------- */
+.leaves { position: absolute; inset: -4%; animation: spin 70s linear infinite; pointer-events: none; }
+.leaf { position: absolute; width: 34px; height: 34px; color: var(--c, #8fbf9f); filter: drop-shadow(0 4px 10px rgba(0,0,0,.35)); }
+.leaf svg { width: 100%; height: 100%; fill: currentColor; animation: sway 6s ease-in-out infinite; transform-origin: 30% 80%; }
+.leaf.l1 { top: 2%; left: 46%; --c: #9fd0ad; }
+.leaf.l2 { top: 22%; right: 4%; --c: #c9c1ff; width: 26px; height: 26px; }
+.leaf.l3 { bottom: 18%; right: 0; --c: #16a39a; }
+.leaf.l4 { bottom: 0; left: 44%; --c: #8b7ef7; width: 28px; height: 28px; }
+.leaf.l5 { bottom: 20%; left: 0; --c: #9fd0ad; width: 24px; height: 24px; }
+.leaf.l6 { top: 18%; left: 6%; --c: #7fc4bb; width: 30px; height: 30px; }
+.leaf.l2 svg { animation-delay: -1s; } .leaf.l3 svg { animation-delay: -2.2s; }
+.leaf.l4 svg { animation-delay: -3.4s; } .leaf.l5 svg { animation-delay: -4.1s; } .leaf.l6 svg { animation-delay: -5s; }
+@keyframes sway { 0%,100% { transform: rotate(-18deg) translateY(0); } 50% { transform: rotate(22deg) translateY(-6px); } }
+@media (max-width: 560px) { .leaf { width: 24px; height: 24px; } }

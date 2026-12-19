@@ -2,6 +2,7 @@
 layout: default
 ---
 <section class="page-hero {{ page.hero_class }}">
+  {% include landscape.html size="small" %}
   <div class="wrap">
     <h1>{% if page.emoji %}<span class="title-emoji">{{ page.emoji }}</span>{% endif %}{{ page.title }}</h1>
     {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
