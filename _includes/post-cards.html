@@ -1,0 +1,22 @@
+{% assign lim = include.limit | default: 100 %}
+{% if include.posts.size > 0 %}
+<div class="post-grid">
+  {% for post in include.posts limit: lim %}
+  {% assign cat = post.categories | first %}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    <div class="post-thumb thumb-{{ cat }}">
+      {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% else %}<span class="thumb-icon">{{ site.emoji[cat] | default: "📝" }}</span>{% endif %}
+    </div>
+    <div class="post-card-body">
+      <p class="post-meta"><span class="pill pill-{{ cat }}">{{ site.emoji[cat] }} {{ cat }}</span><span>{{ post.date | date: "%b %-d, %Y" }}</span></p>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.excerpt | strip_html | truncatewords: 22 }}</p>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty">
+  <p>🌱 No posts here yet. The first one is on its way.</p>
+</div>
+{% endif %}

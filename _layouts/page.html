@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<section class="page-hero {{ page.hero_class }}">
+  <div class="wrap">
+    <h1>{% if page.emoji %}<span class="title-emoji">{{ page.emoji }}</span>{% endif %}{{ page.title }}</h1>
+    {% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
+  </div>
+  {% include ecg.html %}
+</section>
+<div class="wrap page-body">
+  {{ content }}
+</div>

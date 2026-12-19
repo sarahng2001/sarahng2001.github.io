@@ -1,0 +1,1 @@
+<span class="avatar avatar-{{ include.size | default: 'lg' }}">{% if site.avatar != "" %}<img src="{{ site.avatar | relative_url }}" alt="{{ site.author }}">{% else %}{{ site.author | slice: 0 }}{% endif %}</span>

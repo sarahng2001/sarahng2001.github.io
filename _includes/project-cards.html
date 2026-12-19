@@ -1,0 +1,14 @@
+<div class="project-grid">
+  {% for p in include.projects %}{% if include.featured == nil or p.featured %}
+  <article class="project-card">
+    <div class="project-top">
+      <span class="project-icon">{{ p.emoji | default: "🔬" }}</span>
+      {% if p.status %}<span class="status">{{ p.status }}</span>{% endif %}
+    </div>
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.summary }}</p>
+    <ul class="chips">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% if p.link %}<a class="text-link" href="{{ p.link }}">View on GitHub {% include icons.html name="arrow" %}</a>{% endif %}
+  </article>
+  {% endif %}{% endfor %}
+</div>

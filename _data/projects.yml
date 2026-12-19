@@ -1,0 +1,32 @@
+# Your projects. Add a new one by copying a block.
+# featured: true shows it on the home page too. emoji is the icon on the card.
+- title: Fracture X-ray Report Agent
+  emoji: "🦴"
+  status: In progress
+  summary: An AI agent that finds fractures on X-ray images with a YOLO model and writes a short report in plain English.
+  tags: [Computer vision, YOLO, AI agents]
+  link: https://github.com/sarahng2001/fracture-report-agent
+  featured: true
+
+- title: Heart Disease Risk from Health Records
+  emoji: "❤️"
+  summary: A Random Forest model on heart-related EHR data, with SHAP to show which factors drive each prediction.
+  tags: [Machine learning, Explainable AI, SHAP]
+  featured: true
+
+- title: Healthcare FHIR API
+  emoji: "🏥"
+  summary: A small FHIR-style API for health data, built with FastAPI and SQLite.
+  tags: [FastAPI, FHIR, SQLite]
+  featured: true
+
+- title: Pneumonia Detection on Chest X-rays
+  emoji: "🫁"
+  summary: A convolutional neural network that classifies chest X-rays as normal or pneumonia.
+  tags: [Deep learning, CNN, Medical imaging]
+
+- title: Traffic Sign Detection with 3D Localization
+  emoji: "🚦"
+  status: BSc thesis
+  summary: Detecting and recognizing traffic signs with CNNs, then placing them in 3D space.
+  tags: [Computer vision, CNN]

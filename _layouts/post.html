@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
+<article class="post">
+  <header class="post-head wrap-narrow">
+    <p class="post-meta">
+      {% for c in page.categories %}<a class="pill pill-{{ c }}" href="{{ '/' | append: c | append: '/' | relative_url }}">{{ site.emoji[c] }} {{ c }}</a>{% endfor %}
+      <span>{{ page.date | date: "%B %-d, %Y" }}</span><span>·</span><span>{{ mins }} min read</span>
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="post-sub">{{ page.subtitle }}</p>{% endif %}
+  </header>
+  {% if page.image %}<figure class="post-cover wrap"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}"></figure>{% endif %}
+  <div class="post-body wrap-narrow">
+    {{ content }}
+  </div>
+  <footer class="post-foot wrap-narrow">
+    {% include avatar.html size="sm" %}
+    <div>
+      <strong>Written by {{ site.author }}</strong>
+      <p>{{ site.role }}</p>
+    </div>
+  </footer>
+  <nav class="post-nav wrap-narrow">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>Older</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Newer</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</article>

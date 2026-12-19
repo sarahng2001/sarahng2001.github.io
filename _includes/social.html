@@ -1,0 +1,6 @@
+<div class="social">
+  {% if site.github_username != "" %}<a href="https://github.com/{{ site.github_username }}" aria-label="GitHub">{% include icons.html name="github" %}</a>{% endif %}
+  {% if site.linkedin_url != "" %}<a href="{{ site.linkedin_url }}" aria-label="LinkedIn">{% include icons.html name="linkedin" %}</a>{% endif %}
+  {% if site.email != "" %}<a href="mailto:{{ site.email }}" aria-label="Email">{% include icons.html name="mail" %}</a>{% endif %}
+  <a href="{{ '/feed.xml' | relative_url }}" aria-label="RSS feed">{% include icons.html name="rss" %}</a>
+</div>
