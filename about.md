@@ -29,5 +29,9 @@ I started this blog to keep a record of what I build, what I learn and the place
 - 🎓 Finishing my Master's degree
 - 🇹🇷 Learning Turkish
 
+## 📬 Get in touch
+
+The best way to reach me is by email: [{{ site.email }}](mailto:{{ site.email }}). You can also find me on [GitHub](https://github.com/{{ site.github_username }}).
+
 </div>
 </div>

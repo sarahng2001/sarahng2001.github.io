@@ -10,6 +10,7 @@ layout: default
       <div class="hero-actions">
         <a class="btn btn-primary" href="#latest">Read the blog</a>
         <a class="btn btn-ghost" href="{{ '/projects/' | relative_url }}">See my projects</a>
+        {% if site.email != "" %}<a class="btn btn-ghost" href="mailto:{{ site.email }}">✉️ Contact me</a>{% endif %}
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -23,10 +24,23 @@ layout: default
         </g>
       </svg>
       {% include avatar.html size="lg" %}
-      <span class="float f1">🩻</span><span class="float f2">🧬</span><span class="float f3">🩺</span><span class="float f4">🧠</span><span class="float f5">💊</span>
+      <span class="float f1">🩻</span><span class="float f2">💻</span><span class="float f3">🧬</span><span class="float f4 code">&lt;/&gt;</span><span class="float f5">🩺</span><span class="float f6">🤖</span><span class="float f7">⚙️</span>
     </div>
   </div>
   {% include ecg.html %}
+</section>
+
+<section class="wrap section intro-strip">
+  <figure class="intro-photo">
+    <img src="{{ '/assets/images/about-blossom.jpg' | relative_url }}" alt="Sara in sunglasses under a tree full of white blossoms" loading="lazy">
+    <figcaption>🌸 Spring blossoms</figcaption>
+  </figure>
+  <div class="intro-text">
+    <h2>🌿 A little about me</h2>
+    <p>I'm a Master's student in Computer Engineering, living in Istanbul. Most days I'm training models on medical images and turning them into tools people can actually use.</p>
+    <p>Outside the lab I learn Turkish one word at a time and collect new places to write about.</p>
+    <a class="text-link" href="{{ '/about/' | relative_url }}">More about me {% include icons.html name="arrow" %}</a>
+  </div>
 </section>
 
 <section class="wrap section">
@@ -68,3 +82,13 @@ layout: default
     {% include project-cards.html projects=site.data.projects featured=true %}
   </div>
 </section>
+
+{% if site.email != "" %}
+<section class="wrap section">
+  <div class="section-head">
+    <h2>📬 Get in touch</h2>
+  </div>
+  <p>Want to talk about a project, AI in healthcare or a place to visit? Send me an email.</p>
+  <p><a class="btn btn-primary" href="mailto:{{ site.email }}">✉️ {{ site.email }}</a></p>
+</section>
+{% endif %}

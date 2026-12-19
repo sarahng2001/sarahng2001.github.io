@@ -31,7 +31,7 @@ Put pictures in `assets/images/` and use them in a post like this:
 
 ## Add your photo
 
-Put a square photo in `assets/images/`, for example `profile.jpg`, then set `avatar: /assets/images/profile.jpg` in `_config.yml`.
+Put a square photo in `assets/images/`, for example `avatar.jpg`, then set `avatar: /assets/images/avatar-lake-2.jpg` in `_config.yml`.
 
 ## Add or change projects
 
