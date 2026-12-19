@@ -220,18 +220,18 @@ svg { width: 1.2em; height: 1.2em; display: inline-block; vertical-align: -.2em;
 }
 
 /* ---------- Medical touches ---------- */
-/* Small plus-sign pattern behind the dark bands */
+/* Circuit lines and plus signs behind the dark bands */
 .hero, .page-hero {
   position: relative; overflow: hidden;
   background-image:
     radial-gradient(circle at 85% 20%, rgba(123,108,246,.38), transparent 40%),
     radial-gradient(circle at 10% 90%, rgba(22,163,154,.25), transparent 45%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M18 14h4v4h4v4h-4v4h-4v-4h-4v-4h4z' fill='%23ffffff' fill-opacity='.06'/%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.5'%3E%3Cpath d='M0 20h25l10 10h20M80 60H55l-10-10H30M40 0v15M40 80V65'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.1'%3E%3Ccircle cx='55' cy='30' r='2.5'/%3E%3Ccircle cx='30' cy='50' r='2.5'/%3E%3Ccircle cx='40' cy='15' r='2.5'/%3E%3Ccircle cx='40' cy='65' r='2.5'/%3E%3Cpath d='M12 50h3v3h3v3h-3v3h-3v-3H9v-3h3zM64 8h3v3h3v3h-3v3h-3v-3h-3v-3h3z'/%3E%3C/g%3E%3C/svg%3E");
   background-color: var(--ink);
 }
 .page-hero { --c: var(--accent); background-image:
     radial-gradient(circle at 90% 0%, color-mix(in srgb, var(--c) 45%, transparent), transparent 55%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M18 14h4v4h4v4h-4v4h-4v-4h-4v-4h4z' fill='%23ffffff' fill-opacity='.06'/%3E%3C/svg%3E"); }
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1.5'%3E%3Cpath d='M0 20h25l10 10h20M80 60H55l-10-10H30M40 0v15M40 80V65'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.1'%3E%3Ccircle cx='55' cy='30' r='2.5'/%3E%3Ccircle cx='30' cy='50' r='2.5'/%3E%3Ccircle cx='40' cy='15' r='2.5'/%3E%3Ccircle cx='40' cy='65' r='2.5'/%3E%3Cpath d='M12 50h3v3h3v3h-3v3h-3v-3H9v-3h3zM64 8h3v3h3v3h-3v3h-3v-3h-3v-3h3z'/%3E%3C/g%3E%3C/svg%3E"); }
 .page-hero { padding-bottom: 76px; }
 .hero { padding-bottom: 110px; }
 
@@ -247,11 +247,13 @@ svg { width: 1.2em; height: 1.2em; display: inline-block; vertical-align: -.2em;
 .float { position: absolute; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
   font-size: 1.6rem; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18);
   backdrop-filter: blur(4px); animation: bob 5s ease-in-out infinite; }
-.f1 { top: 4%; left: 44%; }
-.f2 { top: 26%; right: 0; animation-delay: -1s; }
-.f3 { bottom: 10%; right: 10%; animation-delay: -2s; }
-.f4 { bottom: 12%; left: 6%; animation-delay: -3s; }
-.f5 { top: 24%; left: 0; animation-delay: -4s; }
+.f1 { top: 2%; left: 43%; }
+.f2 { top: 14%; right: 6%; animation-delay: -1s; }
+.f3 { top: 50%; right: -4%; animation-delay: -2s; }
+.f4 { bottom: 6%; right: 18%; animation-delay: -3s; }
+.f5 { bottom: 6%; left: 18%; animation-delay: -4s; }
+.f6 { top: 50%; left: -4%; animation-delay: -2.5s; }
+.f7 { top: 14%; left: 6%; animation-delay: -1.5s; }
 @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
 
 /* Emoji in nav, titles and cards */
@@ -263,3 +265,19 @@ svg { width: 1.2em; height: 1.2em; display: inline-block; vertical-align: -.2em;
   .nav-emoji { display: none; }
   .float { width: 42px; height: 42px; font-size: 1.2rem; }
 }
+
+/* ---------- Photos ---------- */
+.intro-strip { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: 48px; align-items: center; }
+.intro-photo, .travel-photo { margin: 0; position: relative; }
+.intro-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 22px; box-shadow: var(--shadow); }
+.intro-photo::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border-radius: 22px; border: 2px solid var(--accent); z-index: -1; opacity: .5; }
+figcaption { position: absolute; left: 14px; bottom: 14px; padding: 6px 12px; border-radius: 999px; font-size: .82rem; font-weight: 600; color: var(--ink); background: rgba(255,255,255,.9); }
+.intro-text p { color: var(--muted); font-size: 1.05rem; }
+.travel-photo { margin-bottom: 40px; }
+.travel-photo img { width: 100%; max-height: 520px; object-fit: cover; object-position: center 40%; border-radius: var(--radius); box-shadow: var(--shadow); }
+@media (max-width: 860px) {
+  .intro-strip { grid-template-columns: 1fr; gap: 32px; }
+  .intro-photo { max-width: 420px; }
+}
+
+.float.code { font: 700 1.05rem ui-monospace, Menlo, Consolas, monospace; color: #c9c1ff; }
