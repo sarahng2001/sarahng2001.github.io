@@ -1,0 +1,32 @@
+# ---------- Your details (change these) ----------
+title: Sara
+logo_mark: "S."
+hero_hello: "Hi, I'm Sara."
+hero_line: "I build AI tools for healthcare, and I write about what I make, what I learn and where I travel."
+role: Computer Engineering Master's student · Istanbul
+description: Sara's blog about AI projects, new experiences and travel.
+author: Sara
+
+# Profile photo: put a square photo in assets/images/ and write its path here,
+# for example: /assets/images/profile.jpg  (leave "" to show the letter S)
+avatar: ""
+
+# Your links. Leave "" to hide one.
+github_username: "sarahng2001"
+linkedin_url: ""
+email: ""
+
+# Emoji for each section. Change any of them.
+emoji:
+  projects: "💻"
+  experiences: "✨"
+  travel: "✈️"
+  about: "👋"
+
+# ---------- Leave these as they are ----------
+permalink: /:year/:month/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
