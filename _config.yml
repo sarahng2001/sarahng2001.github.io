@@ -9,19 +9,12 @@ author: Sara
 
 # Profile photo: put a square photo in assets/images/ and write its path here,
 # for example: /assets/images/profile.jpg  (leave "" to show the letter S)
-avatar: "/assets/images/avatar-lake-2.jpg"
+avatar: "/assets/images/avatar-sara.jpg"
 
 # Your links. Leave "" to hide one.
 github_username: "sarahng2001"
 linkedin_url: ""
 email: "s.ahangari2001@gmail.com"
-
-# Emoji for each section. Change any of them.
-emoji:
-  projects: "💻"
-  experiences: "✨"
-  travel: "✈️"
-  about: "👋"
 
 # ---------- Leave these as they are ----------
 permalink: /:year/:month/:title/

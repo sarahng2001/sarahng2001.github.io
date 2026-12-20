@@ -2,7 +2,7 @@
   {% for p in include.projects %}{% if include.featured == nil or p.featured %}
   <article class="project-card">
     <div class="project-top">
-      <span class="project-icon">{{ p.emoji | default: "🔬" }}</span>
+      <span class="project-icon">{% if p.emoji %}{{ p.emoji }}{% else %}{% include icons.html name="projects" %}{% endif %}</span>
       {% if p.status %}<span class="status">{{ p.status }}</span>{% endif %}
     </div>
     <h3>{{ p.title }}</h3>

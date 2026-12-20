@@ -5,7 +5,7 @@ layout: default
 <article class="post">
   <header class="post-head wrap-narrow">
     <p class="post-meta">
-      {% for c in page.categories %}<a class="pill pill-{{ c }}" href="{{ '/' | append: c | append: '/' | relative_url }}">{{ site.emoji[c] }} {{ c }}</a>{% endfor %}
+      {% for c in page.categories %}<a class="pill pill-{{ c }}" href="{{ '/' | append: c | append: '/' | relative_url }}">{{ c }}</a>{% endfor %}
       <span>{{ page.date | date: "%B %-d, %Y" }}</span><span>·</span><span>{{ mins }} min read</span>
     </p>
     <h1>{{ page.title }}</h1>

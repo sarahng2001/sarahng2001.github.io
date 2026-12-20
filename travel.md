@@ -1,6 +1,5 @@
 ---
 layout: page
-emoji: "✈️"
 title: Travel
 intro: Places I visit, with photos and short notes.
 hero_class: hero-travel

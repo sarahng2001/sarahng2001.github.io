@@ -1,6 +1,5 @@
 ---
 layout: page
-emoji: "👋"
 title: About me
 intro: A little about who I am and what I work on.
 hero_class: hero-about
@@ -19,15 +18,15 @@ Right now I'm building my first AI agent: a tool that looks at an X-ray, finds f
 
 I started this blog to keep a record of what I build, what I learn and the places I see. If something here helps you, I'd love to hear about it.
 
-## 🛠️ What I work with
+## What I work with
 
 <ul class="chips chips-lg">{% for s in site.data.skills %}<li>{{ s }}</li>{% endfor %}</ul>
 
-## 🌱 Currently
+## Currently
 
-- 🦴 Building and improving my fracture report agent
-- 🎓 Finishing my Master's degree
-- 🇹🇷 Learning Turkish
+- Building and improving my fracture report agent
+- Finishing my Master's degree
+- Learning Turkish
 
 ## 📬 Get in touch
 

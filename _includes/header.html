@@ -4,7 +4,7 @@
     <nav class="nav">
       {% assign links = "projects,experiences,travel,about" | split: "," %}
       {% for l in links %}{% assign u = '/' | append: l | append: '/' %}
-      <a href="{{ u | relative_url }}"{% if page.url == u %} class="active"{% endif %}><span class="nav-emoji">{{ site.emoji[l] }}</span>{{ l | capitalize }}</a>
+      <a href="{{ u | relative_url }}"{% if page.url == u %} class="active"{% endif %}>{{ l | capitalize }}</a>
       {% endfor %}
     </nav>
   </div>
